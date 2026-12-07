@@ -36,7 +36,7 @@ BrothersPicks/
 └── README.md           # Documentación del proyecto
 ```
 
-## 🚀 Instalación y Despliegue Local
+## 💻 Instalación y Despliegue Local
 
 Al ser una página estática, no necesita instalar dependencias. Para verla en tu entorno local:
 
@@ -74,10 +74,10 @@ El sitio se publica con **GitHub Pages** desde la rama `main`. El archivo `CNAME
 
 ## 👨‍💻 Autores
 
-**Marko Sebastián Orihuela Carrasco**
-Estudiante de Ingeniería de Computación y Sistemas
+**Marko Sebastián Orihuela Carrasco**  
+Desarrollador Frontend  
 MS
 
-**Elmer Adrian Castro Ortiz**
-Estudiante de Ingeniería de Computación y Sistemas
+**Elmer Adrián Castro Ortiz**  
+Desarrollador Backend  
 MS
