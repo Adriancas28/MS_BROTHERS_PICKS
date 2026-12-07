@@ -70,9 +70,11 @@ El sitio se publica con **GitHub Pages** desde la rama `main`. El archivo `CNAME
 * **Cambiar la duración del contador:** modifica la variable `initialTime` (en segundos) en el bloque `<script>`.
 * **Cambiar los textos:** edita el título (`<h1>`) y los textos con clase `subtext` en `index.html`.
 
-*"Pronósticos con información, decisiones con estrategia."*
+---
 
-## 👨‍💻 Autores
+> *"Pronósticos con información, decisiones con estrategia para ganar juntos."*
+
+### 👨‍💻 Autores
 
 **Marko Sebastián Orihuela Carrasco**  
 Desarrollador Frontend  
